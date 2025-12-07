@@ -1,0 +1,13 @@
+/var/www/html/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   ├── app.js
+│   ├── auth.js
+│   ├── webrtc.js
+│   ├── signaling.js
+│   ├── ui.js
+│   └── config.js
+└── assets/
+    └── (иконки и т.д.)
